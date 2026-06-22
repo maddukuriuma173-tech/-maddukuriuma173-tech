@@ -1,7 +1,6 @@
 # 💫 About Me:
 ## 👨‍💻 About Me<br><br>🔭 I'm currently working on **Student Disciplinary Record & Counselling Log System**<br><br>👯 I'm looking to collaborate on **Full Stack Web Development Projects**<br><br>🤝 I'm looking for help with **Cloud Deployment and System Design**<br><br>🌱 I'm currently learning **React.js, Node.js, Express.js, MongoDB, and AI Tools**<br><br>💬 Ask me about **JavaScript, React, Node.js, MongoDB, and Web Development**<br><br>⚡ Fun fact: **I enjoy transforming innovative ideas into real-world applications and continuously exploring emerging technologies.**
 
-
 ## 🌐 Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/www.linkedin.com/in/maddukuri-uma-529a70379) [![Mastodon](https://img.shields.io/badge/-MASTODON-%232B90D9?logo=mastodon&logoColor=white)](https://mastodon.social/@Uma Maddukuri) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:maddukuriuma173@gmail.com) 
 
